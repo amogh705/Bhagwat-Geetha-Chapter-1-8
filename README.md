@@ -1,3 +1,5 @@
+
+
 # Bhagavad-gītā Boot Camp
 
 Study notes and slide summaries from the Bhagavad-gītā Boot Camp. Each chapter has a mnemonic that breaks it into sections with verse ranges, plus speaker breakdowns, key concepts, and golden lines or verses.
@@ -24,12 +26,10 @@ Study notes and slide summaries from the Bhagavad-gītā Boot Camp. Each chapter
 | 2 | – | 3 | 6 | 63 | 72 |
 | 3 | – | – | 3 | 40 | 43 |
 | 4 | – | – | 1 | 41 | 42 |
-| 5 | – | – | – | – | 29 |
+| 5 | – | – | 1 | 28 | 29 |
 | 6 | – | – | 5 | 42 | 47 |
 | 7 | – | – | – | 30 | 30 |
 | 8 | – | – | 2 | 26 | 28 |
-
-*Chapter 5 speaker counts are not yet in the notes.*
 
 ## Golden Lines and Verses
 
